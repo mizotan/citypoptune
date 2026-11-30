@@ -34,11 +34,11 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "City Pop Tune",
-    "alternateName": "シティポップチューン",
+    "alternateName": "シティポップ チューン",
     "url": "https://mizotan.github.io/citypoptune/",
     "image": "https://mizotan.github.io/citypoptune/1024x500.png",
     "applicationCategory": "MusicApplication",
-    "operatingSystem": "Web, Android",
+    "operatingSystem": "Android",
     "description": "No studio, no skills. Just pure City Pop, one tap.",
     "author": {
       "@type": "Organization",
@@ -230,11 +230,24 @@
       border-radius: 12px;
     }
     .tester-qr-wrap img {
-      width: 140px;
-      height: 140px;
+      width: 110px;
+      height: 110px;
       object-fit: contain;
       border-radius: 8px;
       margin-bottom: 6px;
+      background: #ffffff;
+      padding: 4px;
+    }
+    @media (max-width: 540px) {
+      .tester-links {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-tester-primary,
+      .btn-tester-outline {
+        width: 100%;
+        text-align: center;
+      }
     }
     .tester-qr-caption {
       font-size: 11px;
@@ -350,32 +363,28 @@
           <span lang="en" style="font-size:11.5px; opacity:0.85;">Currently in Google Play Early Access (Closed Testing). Join for free in 2 easy steps.</span>
         </p>
         <div class="tester-steps">
-          <strong>1.</strong> まず「先行プレイ（クローズドテスト）に参加（Googleグループ）」からグループへ参加<br>
-          <strong>2.</strong> 下の「先行プレイ / クローズドテスト参加URL」または「Google Playで開く」・QRコードからアプリを入手
+          <strong>1.</strong> 「① 先行プレイに登録（初回のみ / Googleグループへ登録）」からグループへ参加<br>
+          <strong>2.</strong> 「② 登録後DL」またはスマホ用QRコードからアプリを入手（※初回はリンク先の「テスターになる」をタップ）
         </div>
         <div class="tester-links">
-          <a href="https://groups.google.com/g/bonsaiproject2026/about" class="btn-tester-primary" target="_blank" rel="noopener noreferrer">
-            ① 先行プレイ（クローズドテスト）に参加（Googleグループ） →
+          <a href="https://groups.google.com/g/bonsaiproject2026/" class="btn-tester-outline" target="_blank" rel="noopener noreferrer">
+            ① 先行プレイに登録（初回のみ / Googleグループへ登録）
           </a>
-          <a href="https://play.google.com/apps/testing/com.bonsai.cpt" class="btn-tester-outline" target="_blank" rel="noopener noreferrer">
-            ② For Closed Testers (先行プレイ / クローズドテスト参加URL) →
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.bonsai.cpt" class="btn-tester-outline" target="_blank" rel="noopener noreferrer">
-            Google Playで開く →
+          <a href="https://play.google.com/apps/testing/com.bonsai.cpt" class="btn-tester-primary" target="_blank" rel="noopener noreferrer">
+            ② 登録後DL（テスト参加＆ダウンロード） →
           </a>
         </div>
         <div class="tester-qr-wrap">
-          <img src="qr_cpt.png" alt="先行プレイ（クローズドテスト）参加者スマホ用QRコード">
-          <div class="tester-qr-caption">先行プレイ（クローズドテスト）参加者スマホ用QRコード</div>
+          <img src="qr_cpt.png" alt="City Pop Tune 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+          <div class="tester-qr-caption">② 登録後DL用QR（PCでご覧の方用）</div>
         </div>
         <p class="tester-note">
-          ※Googleアカウントでログインして参加する簡単な仕組みです（無料・いつでも退会できます）。
+          ※Googleアカウントでログインして参加する無料・いつでも退会できる仕組みです。
         </p>
       </div>
 
       <div class="hero-actions">
-        <a href="#" class="btn">Open App</a>
-        <span class="badge-status">Google Play Release: Coming Soon</span>
+        <span class="badge-status">先行テスト中（クローズドテスト）</span>
       </div>
     </div>
   </header>
