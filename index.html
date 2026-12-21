@@ -25,29 +25,44 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@robobonsai">
   <meta name="twitter:title" content="City Pop Tune — One-Tap City Pop Maker">
   <meta name="twitter:description" content="No studio, no skills. Just pure City Pop, one tap.">
   <meta name="twitter:image" content="https://mizotan.github.io/citypoptune/1024x500.png">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "City Pop Tune",
-    "alternateName": "シティポップ チューン",
-    "url": "https://mizotan.github.io/citypoptune/",
-    "image": "https://mizotan.github.io/citypoptune/1024x500.png",
-    "applicationCategory": "MusicApplication",
-    "operatingSystem": "Android",
-    "description": "No studio, no skills. Just pure City Pop, one tap.",
-    "author": {
-      "@type": "Organization",
-      "name": "BONSAI PROJECT",
-      "alternateName": "盆栽企画",
-      "url": "https://mizotan.github.io/bonsaiproject/"
-    },
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "City Pop Tune",
+  "alternateName": "シティポップ チューン",
+  "url": "https://mizotan.github.io/citypoptune/",
+  "image": "https://mizotan.github.io/citypoptune/1024x500.png",
+  "applicationCategory": "MusicApplication",
+  "operatingSystem": "Android",
+  "description": "No studio, no skills. Just pure City Pop, one tap.",
+  "author": {
+    "@type": "Organization",
+    "name": "BONSAI PROJECT",
+    "alternateName": "盆栽企画",
+    "url": "https://mizotan.github.io/bonsaiproject/",
+    "sameAs": [
+      "https://x.com/robobonsai",
+      "https://github.com/mizotan"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "dateModified": "2026-12-21",
+  "datePublished": "2026-11-06",
+  "inLanguage": [
+    "en",
+    "ja"
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -338,6 +353,107 @@
     .footer-nav a:hover { color: var(--teal-deep); }
     .copyright { margin: 38px auto 0; font-size: 10px; letter-spacing: 0.2em; color: var(--muted); max-width: none; }
   </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BONSAI PROJECT 公式ポータル",
+      "item": "https://mizotan.github.io/bonsaiproject/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "City Pop Tune",
+      "item": "https://mizotan.github.io/citypoptune/"
+    }
+  ]
+}
+  </script>
+
+  <style id="bonsai-faq-hairline">
+    .bonsai-faq-wrap {
+      max-width: 780px;
+      margin: 48px auto 32px;
+      padding: 0 20px;
+      color: inherit;
+    }
+    .bonsai-faq-title {
+      font-size: 0.9rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.72;
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid currentColor;
+    }
+    .bonsai-faq-item {
+      border-bottom: 1px solid rgba(128, 128, 128, 0.28);
+      padding: 12px 0;
+    }
+    .bonsai-faq-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .bonsai-faq-item summary::-webkit-details-marker { display: none; }
+    .bonsai-faq-item summary::after {
+      content: "+";
+      font-size: 1.05rem;
+      opacity: 0.65;
+      flex-shrink: 0;
+    }
+    .bonsai-faq-item[open] summary::after { content: "−"; }
+    .bonsai-faq-item p {
+      margin: 10px 0 4px;
+      font-size: 0.9rem;
+      line-height: 1.75;
+      opacity: 0.85;
+    }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need music theory or studio gear to use City Pop Tune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. City Pop Tune is a one-tap 80s City Pop music maker for Android designed for instant playback and remixing with no musical background required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I export tracks created in City Pop Tune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can export your generated grooves as audio files directly on your Android device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I join the City Pop Tune closed test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Join the BONSAI PROJECT Google Group (bonsaiproject2026), then open the Google Play testing link to download."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -382,11 +498,11 @@
         </div>
         <div class="tester-qr-pair">
           <div class="tester-qr-wrap">
-            <img src="qr_bonsaiproject2026.png" alt="先行プレイ登録（Googleグループ）スマホ用QRコード" onerror="this.parentElement.style.display='none';">
+            <img src="qr_bonsaiproject2026.png" alt="先行プレイ登録（Googleグループ）スマホ用QRコード" onerror="this.parentElement.style.display='none';" loading="lazy" decoding="async" width="110" height="110">
             <div class="tester-qr-caption">① 先行プレイ登録QR（初回のみ）</div>
           </div>
           <div class="tester-qr-wrap">
-            <img src="qr_cpt.png" alt="City Pop Tune 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <img src="qr_cpt.png" alt="City Pop Tune 登録後DL用QRコード" onerror="this.parentElement.style.display='none';" loading="lazy" decoding="async" width="110" height="110">
             <div class="tester-qr-caption">② 登録後DL用QR（City Pop Tune）</div>
           </div>
         </div>
@@ -468,12 +584,28 @@
   </section>
 
   <!-- Footer -->
-  <footer>
+  
+  <section class="bonsai-faq-wrap" aria-label="FAQ">
+    <h2 class="bonsai-faq-title">FAQ</h2>
+    <details class="bonsai-faq-item">
+      <summary>Do I need music theory or studio gear to use City Pop Tune?</summary>
+      <p>No. City Pop Tune is a one-tap 80s City Pop music maker for Android designed for instant playback and remixing with no musical background required.</p>
+    </details>
+    <details class="bonsai-faq-item">
+      <summary>Can I export tracks created in City Pop Tune?</summary>
+      <p>Yes. You can export your generated grooves as audio files directly on your Android device.</p>
+    </details>
+    <details class="bonsai-faq-item">
+      <summary>How do I join the City Pop Tune closed test?</summary>
+      <p>Join the BONSAI PROJECT Google Group (bonsaiproject2026), then open the Google Play testing link to download.</p>
+    </details>
+  </section>
+<footer>
     <div class="container">
       <div class="footer-title">CITY POP TUNE</div>
 
       <a href="https://mizotan.github.io/bonsaiproject/" class="brand-link" title="BONSAI PROJECT Official Portal">
-        <img src="rogo.png" alt="盆栽企画 presents (BONSAI PROJECT)" class="brand-logo">
+        <img src="rogo.png" alt="盆栽企画 presents (BONSAI PROJECT)" class="brand-logo" loading="lazy" decoding="async" width="64" height="64">
         <div class="credit">
           盆栽企画 presents
           <span>BONSAI PROJECT OFFICIAL</span>
